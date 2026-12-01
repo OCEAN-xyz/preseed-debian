@@ -4,6 +4,10 @@ This image takes care of installing [Debian trixie](https://www.debian.org) auto
 The behavior of the installer is to automatically select the biggest disk.
 The default user is `box` and the password is `datumbox` (It will automatically ask you to change it upon first login).
 
+The installation will automatically update itself via `unattended-upgrades` but it will **not** restart the services and the device automatically to avoid downtimes.
+You will have to restart it from time to time to apply the updates (including the security fixes). 
+
+
 Depedency:
 ```
 sudo apt install -y xorriso wget gzip apt-utils cpio curl
